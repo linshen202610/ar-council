@@ -1,0 +1,8 @@
+*.env
+council_profile.json
+council_daemon.json
+*.state
+*.log
+__pycache__/
+*.pyc
+council_result_*.md

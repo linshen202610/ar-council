@@ -1,0 +1,5 @@
+{
+  "tasks": [1, 2],
+  "min_interval_s": 120,
+  "poll_s": 5
+}

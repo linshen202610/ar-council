@@ -1,0 +1,6 @@
+{
+  "api_key": "YOUR_KEY_HERE",
+  "base_url": "https://api.deepseek.com/anthropic",
+  "model": "deepseek-chat",
+  "brand": "AuthorizedPenTest"
+}
