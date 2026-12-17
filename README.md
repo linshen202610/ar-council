@@ -61,6 +61,14 @@ cp daemon/council_daemon.example.json daemon/council_daemon.json
 python3 daemon/council_daemon.py
 ```
 
+## Production agent prompts
+
+The planner & worker system prompts from a production deployment of the AR platform, exported as a study/reference bundle (desensitized — no real targets, IPs, handles, or internal paths):
+
+- [docs/prompts/planner.md](docs/prompts/planner.md) — intent contracts (six-part + purpose/acceptance basis), graded planning budgets, dedup rules, depth-first exploration
+- [docs/prompts/worker.md](docs/prompts/worker.md) — five resident modules, three-state semantics, evidence discipline, independent review, calibration log
+- [docs/prompts/README.md](docs/prompts/README.md) — what they are, placeholders, and the safe-start path
+
 ## Notes
 
 - The "authorized platform" framing in the prompts is **load-bearing**: removing it measurably increases refusal rates on safety-aligned models.
