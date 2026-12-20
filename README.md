@@ -26,6 +26,8 @@ Honest conclusion: the council does **not** produce more findings — it produce
 
 Full methodology and raw data: [docs/ab-experiment.md](docs/ab-experiment.md).
 
+Worked decision example — same input given to a single-model baseline and to the council, with scoring rubric and token/cost accounting (synthetic data, no real target): [docs/decision-example.md](docs/decision-example.md).
+
 ## Architecture
 
 ```
