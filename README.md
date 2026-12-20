@@ -28,6 +28,8 @@ Full methodology and raw data: [docs/ab-experiment.md](docs/ab-experiment.md).
 
 Worked decision example — same input given to a single-model baseline and to the council, with scoring rubric and token/cost accounting (synthetic data, no real target): [docs/decision-example.md](docs/decision-example.md).
 
+Matched examples — eight synthetic decisions (pivot after WAF block, sunk cost, timing confound, contradictory evidence, scope boundary, rate-limit budget, state-changing verification, wrap-up) run through both arms with a blinded judge: [docs/matched-examples.md](docs/matched-examples.md).
+
 ## Architecture
 
 ```
