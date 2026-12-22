@@ -2,6 +2,10 @@
 
 **Council of Experts for the AR platform — make LLM pentest agents deliberate like a real red team.**
 
+> Listed in the [awesome-ai-security-tools Watchlist](https://github.com/scadastrangelove/awesome-ai-security-tools/blob/main/WATCHLIST.md). If this helps your work, a ⭐ helps others find it.
+
+**What's inside:** a drop-in on-demand council tool · an always-on anomaly watchdog daemon · a self-contained synthetic decision example with cost accounting · eight matched baseline-vs-council examples · the production planner/worker system prompts. Start with [Quick start](#quick-start), then [When to use it](docs/when-to-use.md).
+
 Two components for the AR autonomous pentest platform (war-room + activity log):
 
 | Component | Mode | What it does |
@@ -28,7 +32,7 @@ Full methodology and raw data: [docs/ab-experiment.md](docs/ab-experiment.md).
 
 Worked decision example — same input given to a single-model baseline and to the council, with scoring rubric and token/cost accounting (synthetic data, no real target): [docs/decision-example.md](docs/decision-example.md).
 
-Matched examples — eight synthetic decisions (pivot after WAF block, sunk cost, timing confound, contradictory evidence, scope boundary, rate-limit budget, state-changing verification, wrap-up) run through both arms with a blinded judge: [docs/matched-examples.md](docs/matched-examples.md).
+Matched examples — eight synthetic decisions (pivot after WAF block, sunk cost, timing confound, contradictory evidence, scope boundary, rate-limit budget, state-changing verification, wrap-up) run through both arms with a blinded judge: [docs/matched-examples.md](docs/matched-examples.md). Rule of thumb for when the 13 calls are worth it: [docs/when-to-use.md](docs/when-to-use.md).
 
 ## Architecture
 
