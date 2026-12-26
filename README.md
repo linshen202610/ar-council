@@ -77,6 +77,10 @@ The planner & worker system prompts from a production deployment of the AR platf
 - [docs/prompts/worker.md](docs/prompts/worker.md) — five resident modules, three-state semantics, evidence discipline, independent review, calibration log
 - [docs/prompts/README.md](docs/prompts/README.md) — what they are, placeholders, and the safe-start path
 
+## v7 worker core (Go source)
+
+The native v7 worker core from a production build (r20): the `S` executor + async B1–B4 advisor runtime with durable journal and at-least-once feedback, plus tests. Not standalone — it needs the host modules. See [v7/README.md](v7/README.md).
+
 ## Notes
 
 - The "authorized platform" framing in the prompts is **load-bearing**: removing it measurably increases refusal rates on safety-aligned models.
